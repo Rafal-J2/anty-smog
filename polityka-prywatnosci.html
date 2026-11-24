@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Polityka prywatności – Anty Smog</title>
+  <title>Polityka prywatności – Wdech</title>
   <style>
     :root {
       --bg: #f6f7f9;
@@ -37,6 +37,7 @@
     }
     h1 { font-size: 1.7rem; margin: 0 0 4px; }
     h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+    h3 { font-size: 1rem; margin: 20px 0 6px; }
     p, li { color: var(--text); }
     .updated { color: var(--muted); margin: 0 0 24px; }
     .summary {
@@ -52,31 +53,37 @@
 </head>
 <body>
 <main>
-  <h1>Polityka prywatności aplikacji Anty Smog</h1>
-  <p class="updated">Obowiązuje od 27 października 2026 r.</p>
+  <h1>Polityka prywatności aplikacji Wdech</h1>
+  <p class="updated">Obowiązuje od 24 listopada 2026 r. (poprzednia wersja: 27 października 2026 r.)</p>
 
   <div class="summary">
     <strong>W skrócie</strong>
     <ul>
-      <li>Aplikacja nie wymaga konta i nie wysyła twórcy żadnych Twoich danych.</li>
-      <li>Nie ma reklam, analityki ani śledzenia.</li>
+      <li>Aplikacja nie wymaga konta, nie ma reklam i nie używa identyfikatora reklamowego.</li>
       <li>Ulubione stacje i ustawienia są zapisane tylko na Twoim telefonie.</li>
-      <li>Lokalizacja jest używana tylko na telefonie, żeby pokazać Twoją pozycję na mapie.</li>
+      <li>Lokalizacja jest używana tylko na telefonie: do pokazania Twojej pozycji na mapie
+        i znalezienia najbliższych czujników. Nie jest nigdzie wysyłana.</li>
+      <li>Aplikacja wysyła raporty o błędach i statystyki użycia (Google Firebase), bez imienia,
+        adresu e-mail i dokładnego położenia, żeby twórca wiedział, co naprawić i rozwijać. Oba możesz wyłączyć w aplikacji:
+        „O aplikacji” → „Pomóż ulepszać Wdech”.</li>
       <li>Mapę dostarcza Google, które samo zbiera część danych technicznych (opis niżej).</li>
     </ul>
   </div>
 
   <h2>1. Administrator danych</h2>
   <p>
-    Twórcą aplikacji Anty Smog jest Rafał Jeroś. W sprawach dotyczących prywatności
+    Twórcą aplikacji Wdech – Jakość powietrza (dalej „Wdech”) i administratorem danych
+    opisanych w punkcie 5 jest Rafał Jeroś. W sprawach dotyczących prywatności
     możesz napisać na adres <a href="mailto:dev.software15@gmail.com">dev.software15@gmail.com</a>.
   </p>
 
   <h2>2. Lokalizacja</h2>
   <p>
-    Aplikacja prosi o dostęp do lokalizacji tylko po to, żeby po naciśnięciu przycisku
-    lokalizacji przesunąć mapę do miejsca, w którym jesteś, i pokazać Twoją pozycję.
-    Zgoda jest dobrowolna: bez niej aplikacja działa normalnie, a mapę przesuwasz ręcznie.
+    Aplikacja prosi o dostęp do lokalizacji dopiero wtedy, gdy sam naciśniesz przycisk lokalizacji
+    na mapie albo „Użyj mojej lokalizacji” przy wyszukiwaniu czujników. Położenie służy tylko do
+    przesunięcia mapy w miejsce, w którym jesteś, i do znalezienia najbliższych czujników.
+    Najbliższe czujniki są wyszukiwane na telefonie. Zgoda jest dobrowolna: bez niej aplikacja
+    działa normalnie, a miejscowość wpisujesz albo mapę przesuwasz ręcznie.
   </p>
   <p>
     Twoja lokalizacja nie jest wysyłana do twórcy aplikacji ani nigdzie przez nią zapisywana.
@@ -86,18 +93,20 @@
 
   <h2>3. Powiadomienia</h2>
   <p>
-    Jeśli włączysz powiadomienia, aplikacja mniej więcej raz na godzinę pobiera w tle
-    aktualne dane o jakości powietrza dla wybranych przez Ciebie stacji i sama, na telefonie,
-    sprawdza, czy powinna Cię powiadomić. Do tego potrzebuje zgody na wyświetlanie
-    powiadomień, którą możesz w każdej chwili wycofać w ustawieniach telefonu.
+    Mniej więcej raz na godzinę aplikacja pobiera w tle aktualne dane o jakości powietrza
+    dla stacji pokazywanej w widżecie. Jeśli włączysz powiadomienia, pobiera też dane
+    wybranej przez Ciebie stacji i sama, na telefonie, sprawdza, czy powinna Cię powiadomić.
+    Do tego potrzebuje zgody na wyświetlanie powiadomień, którą możesz w każdej chwili
+    wycofać w ustawieniach telefonu.
   </p>
 
   <h2>4. Dane zapisane na telefonie</h2>
   <p>Na Twoim urządzeniu, w pamięci aplikacji, zapisywane są:</p>
   <ul>
-    <li>ulubione stacje i stacja wybrana dla widżetu,</li>
-    <li>stacje z włączonymi powiadomieniami i ostatnio zgłoszony poziom jakości powietrza,</li>
-    <li>ustawienia: motyw, norma (GIOŚ lub WHO), cisza nocna,</li>
+    <li>ulubione stacje, ich kolejność, ostatnie pomiary i stacja wybrana dla widżetu,</li>
+    <li>stacja z włączonymi powiadomieniami i ostatnio zgłoszony poziom jakości powietrza,</li>
+    <li>ustawienia: motyw, norma (GIOŚ lub WHO), sposób pokazywania wartości, cisza nocna,
+      włączenie raportów o błędach i statystyk użycia,</li>
     <li>ostatni widok mapy.</li>
   </ul>
   <p>
@@ -105,19 +114,74 @@
     telefonu albo odinstalowując aplikację.
   </p>
 
-  <h2>5. Skąd pochodzą dane o jakości powietrza</h2>
+  <h2>5. Raporty o błędach i statystyki użycia</h2>
   <p>
-    Pomiary pochodzą z otwartych danych Edukacyjnej Sieci Antysmogowej (NASK)
-    i Głównego Inspektoratu Ochrony Środowiska (GIOŚ). Aplikacja nie łączy się z nimi
-    bezpośrednio, tylko pobiera przygotowane pliki z serwisu GitHub Pages
-    (<code>rafal-j2.github.io</code>). Jak przy każdym połączeniu internetowym, serwer
-    GitHub otrzymuje przy tym adres IP i podstawowe informacje techniczne o zapytaniu.
-    Aplikacja nie wysyła w tych zapytaniach żadnych Twoich danych, a twórca nie ma dostępu
-    do dzienników serwera. Zasady przetwarzania danych przez GitHub opisuje
-    <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">polityka prywatności GitHub</a>.
+    Wdech robi jedna osoba. Żeby wiedzieć, co się psuje i z których funkcji ludzie korzystają,
+    aplikacja używa dwóch usług Google Firebase. Obie są domyślnie włączone i każdą możesz
+    w dowolnej chwili wyłączyć w aplikacji: „O aplikacji” → „Pomóż ulepszać Wdech”.
+    Przekazywanie tych danych jest dobrowolne: po wyłączeniu aplikacja przestaje je wysyłać
+    i działa tak samo. Dane mogą być wysyłane także wtedy, gdy aplikacja działa w tle
+    (na przykład informacja, że wysłała powiadomienie, albo raport o błędzie zadania w tle).
   </p>
 
-  <h2>6. Mapa Google</h2>
+  <h3>Raporty o błędach (Firebase Crashlytics)</h3>
+  <p>
+    Gdy aplikacja się zepsuje albo zamknie z powodu błędu, wysyła raport zawierający:
+    opis błędu i miejsce w kodzie, w którym wystąpił, model i producenta telefonu,
+    wersję Androida i aplikacji, stan urządzenia w chwili błędu (np. wolna pamięć, orientacja
+    ekranu), informację, czy system telefonu został zmodyfikowany (root), oraz losowe
+    identyfikatory instalacji aplikacji. Raporty są przechowywane przez 90 dni, a potem usuwane.
+  </p>
+
+  <h3>Statystyki użycia (Google Analytics dla Firebase)</h3>
+  <p>Aplikacja wysyła informacje o tym, jak jest używana, na przykład:</p>
+  <ul>
+    <li>które ekrany otwierasz i czy aplikację otwarto z widżetu lub powiadomienia,</li>
+    <li>użycie funkcji: dodanie lub usunięcie ulubionej stacji, włączenie powiadomień,
+      przypięcie stacji do widżetu, odświeżenie, zmiana ustawień,</li>
+    <li>nazwę miejscowości wybranej z listy w wyszukiwarce albo miejscowości dodanej
+      do ulubionych stacji (nigdy tekstu, który wpisujesz),</li>
+    <li>ogólne ustawienia aplikacji (np. liczba ulubionych, norma, motyw, czy masz widżet),</li>
+    <li>informacje techniczne: model telefonu, wersja Androida i aplikacji, język,
+      czas trwania sesji oraz losowy identyfikator instalacji aplikacji.</li>
+  </ul>
+  <p>
+    Na podstawie adresu IP Google ustala przybliżone położenie (kraj, region, miasto).
+    Dokładne położenie z GPS nie jest wysyłane. Statystyki nie zawierają imienia, adresu
+    e-mail ani identyfikatora reklamowego i nie służą do reklam ani profilowania.
+    Szczegółowe dane statystyk (powiązane z identyfikatorem instalacji) są usuwane
+    po 14 miesiącach. Dłużej zostają tylko zbiorcze liczby, np. ile osób otworzyło mapę
+    w danym miesiącu, z których nie da się nikogo rozpoznać.
+  </p>
+
+  <h3>Podstawa prawna, odbiorcy i przekazanie poza EOG</h3>
+  <p>
+    Dane są przetwarzane na podstawie prawnie uzasadnionego interesu administratora
+    (art. 6 ust. 1 lit. f RODO), którym jest wykrywanie i naprawianie błędów oraz rozwijanie
+    aplikacji. Możesz się temu sprzeciwić w każdej chwili, wyłączając przełączniki opisane wyżej.
+  </p>
+  <p>
+    Dane przetwarza w imieniu administratora Google (Google Ireland Limited oraz Google LLC)
+    jako dostawca usług Firebase. Mogą być przekazywane do USA na podstawie
+    Ram ochrony danych UE–USA (Data Privacy Framework), a w razie potrzeby
+    standardowych klauzul umownych.
+    Szczegóły opisują
+    <a href="https://firebase.google.com/support/privacy">zasady prywatności Firebase</a>
+    i <a href="https://policies.google.com/privacy?hl=pl">polityka prywatności Google</a>.
+    Twórca widzi zbiorcze statystyki i pojedyncze raporty o błędach, ale bez imienia,
+    adresu e-mail, numeru telefonu ani dokładnego położenia.
+  </p>
+
+  <h2>6. Skąd pochodzą dane o jakości powietrza</h2>
+  <p>
+    Pomiary pochodzą z otwartych danych Edukacyjnej Sieci Antysmogowej (NASK)
+    i Głównego Inspektoratu Ochrony Środowiska (GIOŚ). Aplikacja pobiera je z serwera
+    GitHub, który otrzymuje przy tym adres IP i podstawowe informacje techniczne o zapytaniu
+    (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">polityka prywatności GitHub</a>).
+    Aplikacja nie wysyła w tych zapytaniach żadnych Twoich danych.
+  </p>
+
+  <h2>7. Mapa Google</h2>
   <p>
     Mapa w aplikacji to usługa Google Maps dostarczana przez Google. Podczas jej
     używania Google automatycznie zbiera dane techniczne:
@@ -136,28 +200,34 @@
     oraz <a href="https://maps.google.com/help/terms_maps/?hl=pl">warunki korzystania z Map Google</a>.
   </p>
 
-  <h2>7. Twoje prawa</h2>
+  <h2>8. Twoje prawa</h2>
   <p>
-    Zgodnie z RODO masz prawo do dostępu do swoich danych, ich sprostowania, usunięcia,
-    ograniczenia przetwarzania, przenoszenia oraz do sprzeciwu wobec przetwarzania.
-    Ponieważ twórca aplikacji nie przechowuje żadnych Twoich danych, w sprawie danych
-    zebranych przez Google lub GitHub skontaktuj się bezpośrednio z tymi firmami.
-    Masz też prawo złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych
-    (<a href="https://uodo.gov.pl">uodo.gov.pl</a>).
+    Masz prawa przewidziane w RODO: do dostępu do swoich danych, ich sprostowania, usunięcia
+    i ograniczenia przetwarzania oraz prawo sprzeciwu wobec przetwarzania.
+    Najprostszy sprzeciw wobec raportów o błędach i statystyk to wyłączenie ich w aplikacji.
+    Twórca nie zna Twojego imienia ani adresu e-mail i nie może powiązać statystyk z Tobą,
+    więc nie zawsze będzie w stanie odnaleźć dane konkretnej osoby. W sprawie danych
+    zbieranych przez Google na własne potrzeby (np. przez mapę) lub przez GitHub skontaktuj się
+    bezpośrednio z tymi firmami.
+  </p>
+  <p>
+    Jeśli masz pytania albo zastrzeżenia dotyczące Twoich danych, napisz na adres podany
+    w punkcie 1 — postaram się pomóc. Przysługuje Ci też prawo wniesienia skargi do Prezesa
+    Urzędu Ochrony Danych Osobowych.
   </p>
 
-  <h2>8. Dzieci</h2>
+  <h2>9. Dzieci</h2>
   <p>
     Aplikacja nie jest skierowana specjalnie do dzieci i nie zbiera świadomie danych
     osób poniżej 16. roku życia.
   </p>
 
-  <h2>9. Pliki cookie</h2>
+  <h2>10. Pliki cookie</h2>
   <p>
     Ta strona internetowa nie używa plików cookie ani narzędzi analitycznych.
   </p>
 
-  <h2>10. Zmiany polityki</h2>
+  <h2>11. Zmiany polityki</h2>
   <p>
     Jeśli aplikacja zacznie inaczej korzystać z danych, ta strona zostanie zaktualizowana,
     a nowa data pojawi się na górze.
